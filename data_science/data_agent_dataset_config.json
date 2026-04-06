@@ -1,0 +1,10 @@
+{
+    "datasets": [
+      {
+        "type": "bigquery",
+        "name": "data_agent",
+        "description": "This dataset contains unified marketing data for paid and organic campaigns across platforms such as Google Ads, Meta, TikTok, and Google Analytics. It includes metrics such as impressions, clicks, reach, engagement, spend, CTR, CPC, and ROAS, segmented by campaign, platform, and date."
+      }
+    ]
+  }
+  

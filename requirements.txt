@@ -1,0 +1,46 @@
+# Data Science Agent Requirements
+# Python >= 3.12 required
+
+# Core dependencies
+python-dotenv>=1.0.1
+google-adk>=1.14
+immutabledict>=4.2.1
+sqlglot>=26.10.1
+db-dtypes>=1.4.2
+regex>=2024.11.6
+tabulate>=0.9.0
+absl-py>=2.2.2
+pydantic>=2.11.3
+pandas>=2.3.0
+numpy>=2.3.1
+
+# Google Cloud Platform dependencies
+google-cloud-aiplatform[adk,agent-engines]>=1.93.0
+google-cloud-logging
+google-cloud-bigquery
+google-cloud-storage
+
+# Toolbox and database dependencies
+toolbox-core>=0.3.0
+pg8000>=1.31.2
+
+# OpenTelemetry for tracing
+opentelemetry-sdk>=1.36.0
+opentelemetry-exporter-otlp-proto-http>=1.36.0
+
+# Web framework (for main.py FastAPI server)
+fastapi
+uvicorn
+
+# Build dependencies (for building wheel)
+build>=1.0.0
+setuptools>=65.0.0
+wheel>=0.40.0
+
+# Optional: Development dependencies (uncomment if needed)
+# pytest>=8.3.5
+# pytest-asyncio>=0.26.0
+# google-adk[eval]>=1.14
+# google-cloud-aiplatform[adk,agent-engines,evaluation]>=1.93.0
+# black>=25.9.0
+
